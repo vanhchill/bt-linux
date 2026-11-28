@@ -1,0 +1,8 @@
+BAO CAO THONG KE SINH VIEN
+Tong so sinh vien: 5
+Danh sach sinh vien:
+SV01|Nguyen Van An|K4918DH-CKO
+SV02|Tran Thi Binh|K4918DH-CKO
+SV03|Le Minh Cuong|K4918DH-CKO
+SV04|Pham Thu Dung|K4918DH-CKO
+SV05|Hoang Van Em|K4918DH-CKO
